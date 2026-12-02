@@ -1,0 +1,10 @@
+{
+  "note": "Giam so luong synthetic tu 200 xuong 100 (giu nguyen cac muc khac) de giam ti le anh mo phong ap dao anh that.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

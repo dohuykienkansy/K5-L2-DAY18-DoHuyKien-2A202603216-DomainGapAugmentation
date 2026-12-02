@@ -1,0 +1,79 @@
+{
+  "name": "thu2",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giam so luong synthetic tu 200 xuong 100 (giu nguyen cac muc khac) de giam ti le anh mo phong ap dao anh that.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 162,
+  "labels": "9128ec81524a",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 31,
+        "tp": 11,
+        "fp": 4,
+        "ap50": 52.5,
+        "recall": 35.5,
+        "precision": 73.3
+      },
+      "car": {
+        "support": 104,
+        "tp": 64,
+        "fp": 10,
+        "ap50": 70.7,
+        "recall": 61.5,
+        "precision": 86.5
+      },
+      "all": {
+        "support": 135,
+        "tp": 75,
+        "fp": 14,
+        "ap50": 61.6,
+        "recall": 55.6,
+        "precision": 84.3
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 0,
+        "ap50": 99.6,
+        "recall": 92.3,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 0,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 100.0
+      }
+    }
+  }
+}

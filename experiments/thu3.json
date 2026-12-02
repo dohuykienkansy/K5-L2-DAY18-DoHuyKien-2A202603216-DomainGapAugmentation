@@ -1,0 +1,10 @@
+{
+  "note": "Tang trong so anh that len real=3 (90 luot anh that + 100 anh synth) de can bang ti le hai mien du lieu.",
+  "real": 3,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

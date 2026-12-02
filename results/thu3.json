@@ -1,0 +1,79 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Tang trong so anh that len real=3 (90 luot anh that + 100 anh synth) de can bang ti le hai mien du lieu.",
+    "real": 3,
+    "synth": {
+      "count": 100
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 466,
+  "labels": "9128ec81524a",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 31,
+        "tp": 12,
+        "fp": 8,
+        "ap50": 54.5,
+        "recall": 38.7,
+        "precision": 60.0
+      },
+      "car": {
+        "support": 104,
+        "tp": 64,
+        "fp": 19,
+        "ap50": 64.2,
+        "recall": 61.5,
+        "precision": 77.1
+      },
+      "all": {
+        "support": 135,
+        "tp": 76,
+        "fp": 27,
+        "ap50": 59.4,
+        "recall": 56.3,
+        "precision": 73.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 100.0
+      }
+    }
+  }
+}

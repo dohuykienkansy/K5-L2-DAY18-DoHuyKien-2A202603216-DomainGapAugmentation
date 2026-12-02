@@ -1,0 +1,97 @@
+{
+  "name": "thu7",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Bo mixup gay nhoe, loai cac khung xe buyt CARLA qua synth_exclude.txt, tang real=3 va dung offline FDA style + paste_car/paste_person tren anh synth.",
+    "real": 3,
+    "synth": {
+      "count": 80,
+      "night": 0,
+      "fog": 0,
+      "min_car": 1,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.4,
+      "hsv_v": 0.3,
+      "translate": 0.1,
+      "scale": 0.3,
+      "mosaic": 0.6
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda",
+      "paste_car": 3,
+      "paste_person": 2
+    },
+    "iterations": 800,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 80,
+    "augmented": 80
+  },
+  "device": "0",
+  "train_seconds": 318,
+  "labels": "9128ec81524a",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 31,
+        "tp": 16,
+        "fp": 8,
+        "ap50": 57.0,
+        "recall": 51.6,
+        "precision": 66.7
+      },
+      "car": {
+        "support": 104,
+        "tp": 65,
+        "fp": 20,
+        "ap50": 69.4,
+        "recall": 62.5,
+        "precision": 76.5
+      },
+      "all": {
+        "support": 135,
+        "tp": 81,
+        "fp": 28,
+        "ap50": 63.2,
+        "recall": 60.0,
+        "precision": 74.3
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 4,
+        "ap50": 99.6,
+        "recall": 100.0,
+        "precision": 84.6
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 5,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 90.4
+      }
+    }
+  }
+}

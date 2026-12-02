@@ -1,0 +1,24 @@
+{
+  "note": "Kiem chung do on dinh cua cau hinh ung vien tot nhat thu9 (76.0) voi seed=1 (chon tap anh synth khac va khoi tao augment khac).",
+  "real": 3,
+  "synth": {"count": 80, "night": 0, "fog": 0, "min_car": 1, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.3,
+    "translate": 0.1,
+    "scale": 0.3,
+    "mosaic": 0.6
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "hist",
+    "paste_car": 3,
+    "paste_person": 2
+  },
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 10
+}

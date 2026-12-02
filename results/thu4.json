@@ -1,0 +1,82 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "So voi thu2 (61.6), loc synthetic chi lay ban ngay khong suong va co it nhat 1 car (night=0, fog=0, min_car=1) de bo anh dem, suong mu va cac khung chi co xe buyt CARLA.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "fog": 0,
+      "min_car": 1
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 167,
+  "labels": "9128ec81524a",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 31,
+        "tp": 10,
+        "fp": 3,
+        "ap50": 50.9,
+        "recall": 32.3,
+        "precision": 76.9
+      },
+      "car": {
+        "support": 104,
+        "tp": 63,
+        "fp": 9,
+        "ap50": 69.8,
+        "recall": 60.6,
+        "precision": 87.5
+      },
+      "all": {
+        "support": 135,
+        "tp": 73,
+        "fp": 12,
+        "ap50": 60.3,
+        "recall": 54.1,
+        "precision": 85.9
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 2,
+        "ap50": 99.3,
+        "recall": 96.2,
+        "precision": 92.6
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 2,
+        "ap50": 95.5,
+        "recall": 95.5,
+        "precision": 91.3
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 4,
+        "ap50": 97.4,
+        "recall": 95.8,
+        "precision": 92.0
+      }
+    }
+  }
+}

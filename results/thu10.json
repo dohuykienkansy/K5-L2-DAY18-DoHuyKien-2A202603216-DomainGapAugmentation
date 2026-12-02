@@ -1,0 +1,97 @@
+{
+  "name": "thu10",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giu nguyen cau hinh thu9 (dat 76.0) va ha freeze tu 10 xuong 5 de mo khoa nua sau backbone (tang 5-10) thich nghi dac trung muc trung-cao ma van on dinh.",
+    "real": 3,
+    "synth": {
+      "count": 80,
+      "night": 0,
+      "fog": 0,
+      "min_car": 1,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.4,
+      "hsv_v": 0.3,
+      "translate": 0.1,
+      "scale": 0.3,
+      "mosaic": 0.6
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "hist",
+      "paste_car": 3,
+      "paste_person": 2
+    },
+    "iterations": 800,
+    "imgsz": 640,
+    "freeze": 5
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 80,
+    "augmented": 80
+  },
+  "device": "0",
+  "train_seconds": 163,
+  "labels": "9128ec81524a",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 31,
+        "tp": 20,
+        "fp": 10,
+        "ap50": 70.2,
+        "recall": 64.5,
+        "precision": 66.7
+      },
+      "car": {
+        "support": 104,
+        "tp": 71,
+        "fp": 10,
+        "ap50": 75.2,
+        "recall": 68.3,
+        "precision": 87.7
+      },
+      "all": {
+        "support": 135,
+        "tp": 91,
+        "fp": 20,
+        "ap50": 72.7,
+        "recall": 67.4,
+        "precision": 82.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 92.9
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 6,
+        "ap50": 99.4,
+        "recall": 100.0,
+        "precision": 78.6
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 8,
+        "ap50": 99.7,
+        "recall": 100.0,
+        "precision": 85.7
+      }
+    }
+  }
+}

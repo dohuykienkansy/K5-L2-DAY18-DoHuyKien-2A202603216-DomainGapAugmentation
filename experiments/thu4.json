@@ -1,0 +1,10 @@
+{
+  "note": "So voi thu2 (61.6), loc synthetic chi lay ban ngay khong suong va co it nhat 1 car (night=0, fog=0, min_car=1) de bo anh dem, suong mu va cac khung chi co xe buyt CARLA.",
+  "real": 1,
+  "synth": {"count": 100, "night": 0, "fog": 0, "min_car": 1},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

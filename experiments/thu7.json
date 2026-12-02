@@ -1,0 +1,24 @@
+{
+  "note": "Bo mixup gay nhoe, loai cac khung xe buyt CARLA qua synth_exclude.txt, tang real=3 va dung offline FDA style + paste_car/paste_person tren anh synth.",
+  "real": 3,
+  "synth": {"count": 80, "night": 0, "fog": 0, "min_car": 1, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.3,
+    "translate": 0.1,
+    "scale": 0.3,
+    "mosaic": 0.6
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_car": 3,
+    "paste_person": 2
+  },
+  "iterations": 800,
+  "imgsz": 480,
+  "freeze": 10
+}

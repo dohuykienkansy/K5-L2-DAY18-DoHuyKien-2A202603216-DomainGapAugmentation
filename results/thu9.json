@@ -1,0 +1,97 @@
+{
+  "name": "thu9",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giu nguyen cau hinh thu8 va chi tang imgsz tu 480 len 640 de giup model phat hien vat the nho o xa va vat dan trong mosaic ro hon.",
+    "real": 3,
+    "synth": {
+      "count": 80,
+      "night": 0,
+      "fog": 0,
+      "min_car": 1,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.4,
+      "hsv_v": 0.3,
+      "translate": 0.1,
+      "scale": 0.3,
+      "mosaic": 0.6
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "hist",
+      "paste_car": 3,
+      "paste_person": 2
+    },
+    "iterations": 800,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 80,
+    "augmented": 80
+  },
+  "device": "0",
+  "train_seconds": 550,
+  "labels": "9128ec81524a",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 31,
+        "tp": 23,
+        "fp": 10,
+        "ap50": 73.7,
+        "recall": 74.2,
+        "precision": 69.7
+      },
+      "car": {
+        "support": 104,
+        "tp": 74,
+        "fp": 12,
+        "ap50": 78.3,
+        "recall": 71.2,
+        "precision": 86.0
+      },
+      "all": {
+        "support": 135,
+        "tp": 97,
+        "fp": 22,
+        "ap50": 76.0,
+        "recall": 71.9,
+        "precision": 81.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 2,
+        "ap50": 99.6,
+        "recall": 100.0,
+        "precision": 91.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 3,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 94.1
+      }
+    }
+  }
+}
